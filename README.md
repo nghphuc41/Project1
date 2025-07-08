@@ -1,4 +1,4 @@
-# Project Personal
+# Personal Project
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![GitHub issues](https://img.shields.io/github/issues/nghphuc41/abc)](https://github.com/nghphuc41/abc/issues)
 [![GitHub stars](https://img.shields.io/github/stars/nghphuc41/abc)](https://github.com/nghphuc41/abc/stargazers)
